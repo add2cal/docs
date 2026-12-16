@@ -1,14 +1,16 @@
 ---
 title: Flows mit Pipedream automatisieren
-description: Verbinde Add to Calendar PRO mit Pipedream-Workflows. Nutze Trigger und Aktionen mit unserer offiziellen Pipedream-Integration.
+description: Entdecke Add to Calendar PRO für Pipedream Connect und hilfreiche Migrationshinweise für bestehende gehostete Workflows.
 outline: [2,3]
 ---
 
 # Flows mit Pipedream automatisieren
 
-Mit der [offiziellen Pipedream-App](https://pipedream.com/apps/add-to-calendar-pro) kannst du ganz einfach Add to Calendar PRO Trigger überwachen oder entsprechende Aktionen innerhalb von Pipedream ausführen!
+Beginne für neue Projekte mit dem [Pipedream-Connect-Katalog](https://pipedream.com/apps/add-to-calendar-pro) und den [Beispielen für dein Backend](https://add-to-calendar-pro.com/de/automation/pipedream). Dein System startet den Ablauf, prüft die Daten und gibt Änderungen frei. Connect ist nicht der gehostete Workflows-Editor. Für visuelle No-Code-Workflows nutze [Zapier](/de/automation-integration/zapier).
 
-Du findest die App direkt in Pipedream, wenn du einen Workflow erstellst.
+::: warning Nur für bestehende gehostete Workflows
+[Pipedream kündigt an](https://pipedream.com/docs/workflows), Workflows und String am 31. März 2027 einzustellen. Neuanmeldungen sind geschlossen. Connect ist davon nicht betroffen. Wenn du bereits gehostete Workflows betreibst, lies die Hinweise zum Export und zur Migration vor der Abschaltung. Die Anleitung unten bezieht sich auf den bisherigen Editor, nicht auf Connect.
+:::
 
 ## Pipedream mit Add to Calendar PRO verbinden
 

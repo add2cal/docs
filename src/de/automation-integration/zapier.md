@@ -10,6 +10,8 @@ Mit unserer [offiziellen Zapier-App](https://zapier.com/apps/add-to-calendar-pro
 
 Du findest die App direkt in Zapier, wenn du einen Zap erstellst.
 
+Vier [Zapier-Beispiele](https://add-to-calendar-pro.com/de/automation/zapier) zeigen den Event-Eingang mit Freigabe, die Veröffentlichung nach Zeitplan und die Weitergabe von RSVPs.
+
 ## Zapier mit Add to Calendar PRO verbinden
 
 Um Zapier mit Add to Calendar PRO zu verbinden, musst du zuerst einen [neuen API-Schlüssel](/de/application-manual/settings#api-keys) erstellen.
