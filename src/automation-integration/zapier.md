@@ -10,6 +10,8 @@ You can easily listen for Add to Calendar PRO triggers or execute respective act
 
 You can find it directly from within Zapier when creating a zap.
 
+See [four practical Zapier workflows](https://add-to-calendar-pro.com/automation/zapier) for approved event intake, scheduled publishing, and RSVP handoffs.
+
 ## Connecting Zapier to Add to Calendar PRO
 
 To connect Zapier to Add to Calendar PRO, you first need to create a [new API key](/application-manual/settings#api-keys).

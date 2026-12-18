@@ -16,6 +16,8 @@ https://add-to-calendar-pro.com/mcp
 
 Verwende diese Adresse exakt in Kleinschreibung. Der Server nutzt OAuth. Du hinterlegst deinen API-Schlüssel daher nicht im KI-Assistenten.
 
+Die [MCP-Übersicht](https://add-to-calendar-pro.com/de/add-to-calendar-mcp) zeigt Anwendungsfälle und Alternativen.
+
 ## Voraussetzungen
 
 Du benötigst:

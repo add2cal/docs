@@ -16,6 +16,8 @@ https://add-to-calendar-pro.com/mcp
 
 Use this exact lowercase address. The server uses OAuth, so you do not paste your API key into the AI assistant.
 
+See the [MCP overview](https://add-to-calendar-pro.com/add-to-calendar-mcp) for supported use cases and when to choose another integration.
+
 ## Before you connect
 
 You need:

@@ -2,6 +2,8 @@
 import llmstxt from 'vitepress-plugin-llms';
 import { defineConfig, HeadConfig, resolveConfig } from 'vitepress';
 
+const docsOrigin = 'https://docs.add-to-calendar-pro.com';
+
 export default defineConfig({
   mpa: false, // https://vitepress.dev/guide/mpa-mode
   srcDir: './src',
@@ -13,7 +15,7 @@ export default defineConfig({
   cleanUrls: true,
 
   sitemap: {
-    hostname: 'https://docs.add-to-calendar-pro.com',
+    hostname: docsOrigin,
     xmlns: {
       news: false,
       xhtml: true,
@@ -39,7 +41,7 @@ export default defineConfig({
     pageData.frontmatter.head ??= [];
 
     // add canonical URL
-    const canonicalUrl = `https://docs.add-to-calendar-pro.com/${pageData.relativePath}`
+    const canonicalUrl = `${docsOrigin}/${pageData.relativePath}`
       .replace(/index\.md$/, '')
       .replace(/\.md$/, '');
     pageData.frontmatter.head.push([
@@ -61,10 +63,10 @@ export default defineConfig({
 
     // push dynamic title and description
     const minTitle = 'Add to Calendar PRO Docs';
-    const title = pageData.frontmatter.title + ' | ' + minTitle || minTitle;
+    const title = pageData.title ? `${pageData.title} | ${minTitle}` : minTitle;
     const description = pageData.frontmatter.description || 'Official Add to Calendar PRO Documentation. Add to Calendar Buttons, RSVP Management, ics file generation, and more. Via App, API, and Plugins.';
     pageData.frontmatter.head.push(
-      ['meta', { name: 'description', content: description }],
+      ['meta', { property: 'og:url', content: canonicalUrl }],
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
       ['meta', { name: 'twitter:title', content: title }],
@@ -209,7 +211,7 @@ export default defineConfig({
         nav: [
           { text: '🚀 PRO', link: 'https://add-to-calendar-pro.com/de', rel: 'author' },
           { text: '✨ Features', link: 'https://add-to-calendar-pro.com/de/features', rel: 'author' },
-          { text: '🏷️ Preise', link: 'https://add-to-calendar-pro.com/de/features#pricing', rel: 'author' },
+          { text: '🏷️ Preise', link: 'https://add-to-calendar-pro.com/de/pricing', rel: 'author' },
         ],
       }
     }
@@ -221,11 +223,10 @@ export default defineConfig({
     [ 'meta', { name: 'robots', content: 'index, follow' },],
     [ 'meta', { property: 'og:type', content: 'website' },],
     [ 'meta', { property: 'og:site_name', content: 'Add to Calendar PRO Docs' },],
-    [ 'meta', { property: 'og:image', content: '/fb.png' },],
+    [ 'meta', { property: 'og:image', content: `${docsOrigin}/fb.png` },],
     [ 'meta', { name: 'twitter:card', content: 'summary_large_image' },],
-    [ 'meta', { name: 'twitter:site', content: 'https://docs.add-to-calendar-pro.com' },],
-    [ 'meta', { name: 'twitter:creator', content: 'add2calendar' },],
-    [ 'meta', { name: 'twitter:image', content: '/tw.png' },],
+    [ 'meta', { name: 'twitter:site', content: '@add2calendar' },],
+    [ 'meta', { name: 'twitter:image', content: `${docsOrigin}/tw.png` },],
     [ 'meta', { name: 'msapplication-TileColor', content: '#9755ff' },],
     [ 'meta', { name: 'msapplication-TileImage', content: '/favicons/mstile-144x144.png' },],
     [ 'link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicons/favicon-32x32.png' },],
@@ -374,7 +375,7 @@ export default defineConfig({
     nav: [
       { text: '🚀 PRO', link: 'https://add-to-calendar-pro.com/', rel: 'author' },
       { text: '✨ Features', link: 'https://add-to-calendar-pro.com/features', rel: 'author' },
-      { text: '🏷️ Pricing', link: 'https://add-to-calendar-pro.com/features#pricing', rel: 'author' },
+      { text: '🏷️ Pricing', link: 'https://add-to-calendar-pro.com/pricing', rel: 'author' },
     ],
 
     socialLinks: [
