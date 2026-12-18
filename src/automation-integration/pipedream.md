@@ -1,6 +1,6 @@
 ---
 title: Automate Flows with Pipedream
-description: Explore Add to Calendar PRO actions for Pipedream Connect and find migration guidance for existing hosted Pipedream Workflows.
+description: Explore Add to Calendar PRO actions for Pipedream Connect and learn how to export your old hosted workflow definitions.
 outline: [2,3]
 ---
 
@@ -8,8 +8,8 @@ outline: [2,3]
 
 For new work, start with the [Pipedream Connect catalog](https://pipedream.com/apps/add-to-calendar-pro) and [examples for your backend](https://add-to-calendar-pro.com/automation/pipedream). Your system decides when to run and validates and approves event writes; Connect is not the hosted Workflows editor. For a visual no-code workflow, see [Zapier](/automation-integration/zapier).
 
-::: warning Existing hosted Workflows only
-[Pipedream says](https://pipedream.com/docs/workflows) that Workflows and String will shut down on March 31, 2027, and are closed to new signups. Connect is not affected. If you already use hosted Workflows, consult Pipedream's export and migration guidance before shutdown. The instructions below are for that existing editor, not a Connect setup guide.
+::: warning Hosted Workflows has shut down
+[Pipedream has permanently shut down hosted Workflows](https://status.pipedream.com/incidents/b0z0nrj3gdk9). Connect remains available. If you used the hosted editor, you can [export your workflow definitions](https://connect.pipedream.com/@/workflows-export). The steps below document the retired editor for reference only. They do not apply to Connect.
 :::
 
 ## Connecting Pipedream to Add to Calendar PRO
